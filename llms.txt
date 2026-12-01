@@ -40,8 +40,8 @@ Status: 1 of 6 lights on: Calm
 - not met: Junk-bond spread above 6% (now: 3.68%)
 - not met: S&P 500 35%+ below its record (now: 6.1% below)
 ### 2028: Bottoming [Not yet]
-- not met: S&P 500 near normal value (S&P about 4,041) (now: 13% of the way)
-- not met: Shiller CAPE at 22 or below (now: CAPE 37.4)
+- not met: S&P 500 near normal value (S&P about 3,981) (now: 12% of the way)
+- not met: Shiller CAPE at 22 or below (now: CAPE 37.96)
 - not tracked: Credit spreads peak and turn down (now: not tracked yet (under test))
 
 ## AI credit crisis, as it happens: 0 of 6 readings at crisis level
